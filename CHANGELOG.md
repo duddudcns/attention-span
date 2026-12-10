@@ -2,6 +2,10 @@
 
 Versioning: single rightmost number bumps (0.2 → 0.3 → 0.4 …).
 
+## 0.14.1 (duddudcns fork)
+
+- **Korean writing rules.** Attention-kind ends with a "한국어로 쓸 때" section adapted from epoko77-ai/im-not-ai (MIT), so Korean replies and files read less like AI or a translation. See `plugins/attention-span/NOTICE.md`.
+
 ## 0.14
 
 - **Listed in the Claude plugin directory.** The `/style` command no longer pre-approves its own settings edits, which the directory accepts only from verified organizations. Picking a style now asks you once before it writes to your settings file. Nothing else changed.
